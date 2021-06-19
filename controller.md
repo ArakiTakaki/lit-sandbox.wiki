@@ -1,3 +1,5 @@
+- [lifecycle](https://lit.dev/docs/composition/controllers/#lifecycle)
+
 
 ```clock-controller.ts
 import {ReactiveController, ReactiveControllerHost} from 'lit';
